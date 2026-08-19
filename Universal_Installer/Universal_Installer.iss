@@ -1,7 +1,7 @@
 #define MyAppName "Instalalar Impressora Térmica Não Fiscal"
 #define MyAppVersion "0.9.1"
 #define MyAppPublisher "Delutto"
-#define MyAppURL "https://github.com/Delutto/thermal_printers"
+#define MyAppURL "https://github.com/brunopeeeh/drivers_impressora"
 #define MyAppExeName "MyProg.exe"
 #define MyAppID "{CAEE27B6-4093-4999-BAC5-5175399A31F0}"
 
@@ -94,18 +94,18 @@ begin
             0: // MP-2500 TH
             begin
                if IsWin64 then
-                  URL := 'https://raw.githubusercontent.com/Delutto/thermal_printers/main/Bematech/BematechSpoolerDrivers_x64_v4.4.0.3.exe'
+                  URL := 'https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Bematech/BematechSpoolerDrivers_x64_v4.4.0.3.exe'
                else
-                  URL := 'https://raw.githubusercontent.com/Delutto/thermal_printers/main/Bematech/BematechSpoolerDrivers_x86_v4.4.0.3.exe';   
+                  URL := 'https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Bematech/BematechSpoolerDrivers_x86_v4.4.0.3.exe';   
             end;
             1: // MP-2800 TH
-               URL := 'https://raw.githubusercontent.com/Delutto/thermal_printers/main/Bematech/Bematech_MP_2800_SpoolerDrivers_v1.3.exe';
+               URL := 'https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Bematech/Bematech_MP_2800_SpoolerDrivers_v1.3.exe';
             else // Outras...
             begin
                if IsWin64 then
-                  URL := 'https://raw.githubusercontent.com/Delutto/thermal_printers/main/Bematech/BematechSpoolerDrivers_x64_v6.0.1.0.exe'
+                  URL := 'https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Bematech/BematechSpoolerDrivers_x64_v6.0.1.0.exe'
                else
-                  URL := 'https://raw.githubusercontent.com/Delutto/thermal_printers/main/Bematech/BematechSpoolerDrivers_x86_v6.0.1.0.exe';
+                  URL := 'https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Bematech/BematechSpoolerDrivers_x86_v6.0.1.0.exe';
             end;
          end;
       end;
@@ -113,95 +113,95 @@ begin
       begin
          case ComboBoxModelo.ItemIndex of
             0: // DR700
-               URL := 'https://raw.githubusercontent.com/Delutto/thermal_printers/main/Daruma/Daruma_DR700_Spooler_Driver_v4.0.0.8.exe';
+               URL := 'https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Daruma/Daruma_700_Spooler_Driver_v4.0.3.1.exe';
             1: // DR800
-               URL := 'https://raw.githubusercontent.com/Delutto/thermal_printers/main/Daruma/Daruma_DR800_Spooler_Driver_v2.0.1.7.exe';
+               URL := 'https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Daruma/Daruma_800_Spooler_Driver_v2.0.1.7.exe';
             2: // FS700
-               URL := 'https://raw.githubusercontent.com/Delutto/thermal_printers/main/Daruma/Daruma_FS700_v0.3.7.0.exe';
+               URL := 'https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Daruma/Daruma_700_Spooler_Driver_v4.0.3.1.exe';
             3: // FS700
-               URL := 'https://raw.githubusercontent.com/Delutto/thermal_printers/main/Daruma/Daruma_FS800_v1.0.0.0.exe';
+               URL := 'https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Daruma/Daruma_800_Spooler_Driver_v2.0.1.7.exe';
          end; 
       end;
       2: // Diebold
       begin
          case ComboBoxModelo.ItemIndex of
             2: // IM903TT
-               URL := 'https://raw.githubusercontent.com/Delutto/thermal_printers/main/Diebold/Diebold_IM903TT_1.0.1.exe';
+               URL := 'https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Diebold/Diebold_IM903TT_1.0.1.exe';
             6: // IM113ID
             begin
                if IsWin64 then
-                  URL := 'https://raw.githubusercontent.com/Delutto/thermal_printers/main/Diebold/Diebold_IM113ID_v1.2.0.10_x64.exe'
+                  URL := 'https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Diebold/Diebold_IM113ID_v1.2.0.10_x64.exe'
                else
-                  URL := 'https://raw.githubusercontent.com/Delutto/thermal_printers/main/Diebold/Diebold_Printers_v1.34_drv_1.9.exe';
+                  URL := 'https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Diebold/Diebold_Printers_v1.34_drv_1.9.exe';
             end;
             else
-               URL := 'https://raw.githubusercontent.com/Delutto/thermal_printers/main/Diebold/Diebold_Printers_v1.34_drv_1.9.exe';
+               URL := 'https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Diebold/Diebold_Printers_v1.34_drv_1.9.exe';
          end;
       end;
       3: // Elgin
       begin
          case ComboBoxModelo.ItemIndex of
             0: // i7
-               URL := 'https://raw.githubusercontent.com/Delutto/thermal_printers/main/Elgin/Elgin_i7_i9_v1.7.3.exe';
+               URL := 'https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Elgin/Elgin_i7_i9_v1.7.3.exe';
             1: // i8
-               URL := 'https://raw.githubusercontent.com/Delutto/thermal_printers/main/Elgin/Elgin_i8_v7.1.7.exe';
+               URL := 'https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Elgin/Elgin_i8_v7.1.7.exe';
             2: // i9
-               URL := 'https://raw.githubusercontent.com/Delutto/thermal_printers/main/Elgin/Elgin_i7_i9_v1.7.3.exe';
+               URL := 'https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Elgin/Elgin_i7_i9_v1.7.3.exe';
             5: // Prolific 2303
-               URL := 'https://raw.githubusercontent.com/Delutto/thermal_printers/main/Elgin/PL2303_Driver_v1.12.0.exe';
+               URL := 'https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Elgin/PL2303_Driver_v1.12.0.exe';
             6: // Prolific 23XX
-               URL := 'https://raw.githubusercontent.com/Delutto/thermal_printers/main/Elgin/PL23XX_Driver_v4.0.2.exe';
+               URL := 'https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Elgin/PL23XX_Driver_v4.0.2.exe';
             else // VOX e VOX+
-               URL := 'https://raw.githubusercontent.com/Delutto/thermal_printers/main/Elgin/Elgin_VOX_V1.25.exe';
+               URL := 'https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Elgin/Elgin_VOX_V1.25.exe';
          end;
       end;
       4: // Epson
       begin
          case ComboBoxModelo.ItemIndex of
             0: // TM-T20
-               URL := 'https://raw.githubusercontent.com/Delutto/thermal_printers/main/Epson/Epson_TM-T20_v5.6.0.0.exe';
+               URL := 'https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Epson/Epson_TM-T20_v5.6.0.0.exe';
             1: // TM-T20X
-               URL := 'https://raw.githubusercontent.com/Delutto/thermal_printers/main/Epson/Epson_TM-T20X_v6.1.0.0.exe';
+               URL := 'https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Epson/Epson_TM-T20X_v6.1.0.0.exe';
             2: // TM-T81
-               URL := 'https://raw.githubusercontent.com/Delutto/thermal_printers/main/Epson/Epson_TM-T81_v15.0.0.498.exe';
+               URL := 'https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Epson/Epson_TM-T81_v15.0.0.498.exe';
             3: // TM-T88 IV
-               URL := 'https://raw.githubusercontent.com/Delutto/thermal_printers/main/Epson/Epson_TM-T88_IV_4.0.0.0.exe';
+               URL := 'https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Epson/Epson_TM-T88_IV_4.0.0.0.exe';
             4: // TM-T88 V
-               URL := 'https://raw.githubusercontent.com/Delutto/thermal_printers/main/Epson/Epson_TM-T88_V_v5.6.0.0.exe';
+               URL := 'https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Epson/Epson_TM-T88_V_v5.6.0.0.exe';
             5: // TM-T88 VI
-               URL := 'https://raw.githubusercontent.com/Delutto/thermal_printers/main/Epson/Epson_TM-T88_VI_v5.11.0.0.exe';            
+               URL := 'https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Epson/Epson_TM-T88_VI_v5.11.0.0.exe';            
          end;
       end;
       5: // Jetway
       begin
          case ComboBoxModelo.ItemIndex of
             0: //JP-100
-               URL := 'https://raw.githubusercontent.com/Delutto/thermal_printers/main/Jetway/Jetway_JMP-100_Driver_v2.61J.exe';
+               URL := 'https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Jetway/Jetway_JMP-100_Driver_v2.61J.exe';
             1: //JP-500
-               URL := 'https://raw.githubusercontent.com/Delutto/thermal_printers/main/Jetway/Jetway_JP-500_Printer_Driver_v7.17.exe';
+               URL := 'https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Jetway/Jetway_JP-500_Printer_Driver_v7.17.exe';
             2: //JP-800
-               URL := 'https://raw.githubusercontent.com/Delutto/thermal_printers/main/Jetway/Jetway_JP-800_PrinterDriver_v2.38E.exe';
+               URL := 'https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Jetway/Jetway_JP-800_PrinterDriver_v2.38E.exe';
          end;
       end;
       6: // Perto
-         URL := 'https://raw.githubusercontent.com/Delutto/thermal_printers/main/PertoPrinter/PertoPrinter_Driver_2.5.exe';
+         URL := 'https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/PertoPrinter/PertoPrinter_Driver_2.5.exe';
       7: // POS
-         URL := 'https://raw.githubusercontent.com/Delutto/thermal_printers/main/POS/POS_Printer_Driver_Setup_v11.3.0.0.exe';
+         URL := 'https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/POS/POS_Printer_Driver_Setup_v11.3.0.0.exe';
       8: // Print ID
-         URL := 'https://raw.githubusercontent.com/Delutto/thermal_printers/main/PrintID/Print_iD_&_Print_iD_Touch_v1.1.10.2.exe';
+         URL := 'https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/PrintID/Print_iD_&_Print_iD_Touch_v1.1.10.2.exe';
       9: // Sweda
-         URL := 'https://raw.githubusercontent.com/Delutto/thermal_printers/main/Sweda/Sweda_SI-300_SI-300E_SI-300W_v1.2.0.exe';
+         URL := 'https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Sweda/Sweda_SI-300_SI-300E_SI-300W_v1.2.0.exe';
       10: // Tanca
       begin
          case ComboBoxModelo.ItemIndex of
             0: // TMP-500
-               URL := 'https://raw.githubusercontent.com/Delutto/thermal_printers/main/Tanca/Tanca_TMP-500_v2.61T.exe';
+               URL := 'https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Tanca/Tanca_TMP-500_v2.61T.exe';
             1: // TP-509
-               URL := 'https://raw.githubusercontent.com/Delutto/thermal_printers/main/Tanca/Tanca_TP-509_DriverInstall_v2.62.exe';
+               URL := 'https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Tanca/Tanca_TP-509_DriverInstall_v2.62.exe';
             3: // TP-550
-               URL := 'https://raw.githubusercontent.com/Delutto/thermal_printers/main/Tanca/Tanca_TP-550_Printer_Driver_v8.1.1.2.exe';
+               URL := 'https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Tanca/Tanca_TP-550_Printer_Driver_v8.1.1.2.exe';
             4: // TP-650
-               URL := 'https://raw.githubusercontent.com/Delutto/thermal_printers/main/Tanca/Tanca_TP-650_DriverInstall_v2.11.exe';
+               URL := 'https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Tanca/Tanca_TP-650_DriverInstall_v2.11.exe';
          end;
       end;
    end;
