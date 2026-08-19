@@ -1,0 +1,1496 @@
+{
+  "generatedAt": "2026-08-19T23:47:35.680Z",
+  "baseUrl": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main",
+  "count": 99,
+  "items": [
+    {
+      "id": "argox-todos-os-modelos",
+      "brand": "Argox",
+      "model": "Todos os modelos",
+      "version": "2022.1",
+      "note": null,
+      "logo": null,
+      "downloads": {
+        "driver_x86": null,
+        "driver_x64": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Argox/Argox_PrinterDrivers_v2022.1.exe",
+        "driver": null,
+        "utility": null,
+        "manual": null
+      }
+    },
+    {
+      "id": "bematech-lr-1100",
+      "brand": "Bematech",
+      "model": "LR-1100",
+      "version": "4.2.1.0",
+      "note": null,
+      "logo": "assets/logos/bematech.png",
+      "downloads": {
+        "driver_x86": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Bematech/BemaSetup_LR_x32_v4.2.1.exe",
+        "driver_x64": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Bematech/BemaSetup_LR_x64_v4.2.1.exe",
+        "driver": null,
+        "utility": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/Utilities/Bematech_Utility_v2.10.04_x64.exe",
+        "manual": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/Manuals/Bematech_LR1100_Manual.pdf"
+      }
+    },
+    {
+      "id": "bematech-lr-2000",
+      "brand": "Bematech",
+      "model": "LR-2000",
+      "version": "4.2.1.0",
+      "note": null,
+      "logo": "assets/logos/bematech.png",
+      "downloads": {
+        "driver_x86": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Bematech/BemaSetup_LR_x32_v4.2.1.exe",
+        "driver_x64": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Bematech/BemaSetup_LR_x64_v4.2.1.exe",
+        "driver": null,
+        "utility": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/Utilities/Bematech_Utility_v2.10.04_x64.exe",
+        "manual": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/Manuals/Bematech_LR2000_Manual.pdf"
+      }
+    },
+    {
+      "id": "bematech-mp-2500-th",
+      "brand": "Bematech",
+      "model": "MP-2500 TH",
+      "version": "4.4.0.3",
+      "note": null,
+      "logo": "assets/logos/bematech.png",
+      "downloads": {
+        "driver_x86": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Bematech/BematechSpoolerDrivers_x86_v4.4.0.3.exe",
+        "driver_x64": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Bematech/BematechSpoolerDrivers_x64_v4.4.0.3.exe",
+        "driver": null,
+        "utility": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/Utilities/Bematech_Utility_v2.10.04_x64.exe",
+        "manual": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/Manuals/Bematech%20MP-2500.pdf"
+      }
+    },
+    {
+      "id": "bematech-mp-2800-th",
+      "brand": "Bematech",
+      "model": "MP-2800 TH",
+      "version": "1.3.0.0",
+      "note": null,
+      "logo": "assets/logos/bematech.png",
+      "downloads": {
+        "driver_x86": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Bematech/Bematech_MP_2800_SpoolerDrivers_v1.3.exe",
+        "driver_x64": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Bematech/Bematech_MP_2800_SpoolerDrivers_v1.3.exe",
+        "driver": null,
+        "utility": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/Utilities/Bematech_MP-2800_TH_Utility_v1.4.exe",
+        "manual": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/Manuals/Bematech%20MP-2800.pdf"
+      }
+    },
+    {
+      "id": "bematech-mp-3000-th",
+      "brand": "Bematech",
+      "model": "MP-3000 TH",
+      "version": null,
+      "note": "Deve ser instalada com o driver Generic do Windows",
+      "logo": "assets/logos/bematech.png",
+      "downloads": {
+        "driver_x86": null,
+        "driver_x64": null,
+        "driver": null,
+        "utility": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/Utilities/Bematech_Utility_v2.10.04_x64.exe",
+        "manual": null
+      }
+    },
+    {
+      "id": "bematech-mp-4000-th",
+      "brand": "Bematech",
+      "model": "MP-4000 TH",
+      "version": "4.4.0.3",
+      "note": null,
+      "logo": "assets/logos/bematech.png",
+      "downloads": {
+        "driver_x86": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Bematech/BematechSpoolerDrivers_x86_v4.4.0.3.exe",
+        "driver_x64": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Bematech/BematechSpoolerDrivers_x64_v4.4.0.3.exe",
+        "driver": null,
+        "utility": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/Utilities/Bematech_Utility_v2.10.04_x64.exe",
+        "manual": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/Manuals/Bematech%20MP-4000.pdf"
+      }
+    },
+    {
+      "id": "bematech-mp-4200-hs",
+      "brand": "Bematech",
+      "model": "MP-4200 HS",
+      "version": "1.7.7.0",
+      "note": null,
+      "logo": "assets/logos/bematech.png",
+      "downloads": {
+        "driver_x86": null,
+        "driver_x64": null,
+        "driver": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Bematech/Bematech%20MP-4200-HS_Driver_v1.7.7.exe",
+        "utility": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/Utilities/Bematech_Utility_v2.10.04_x64.exe",
+        "manual": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/3c179594151df435c1e1a1d8a1d5c51419e879af/Manuals/Bematech%20MP-4200%20HS.pdf"
+      }
+    },
+    {
+      "id": "bematech-mp-4200-th",
+      "brand": "Bematech",
+      "model": "MP-4200 TH",
+      "version": "4.4.0.3",
+      "note": null,
+      "logo": "assets/logos/bematech.png",
+      "downloads": {
+        "driver_x86": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Bematech/BematechSpoolerDrivers_x86_v4.4.0.3.exe",
+        "driver_x64": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Bematech/BematechSpoolerDrivers_x64_v4.4.0.3.exe",
+        "driver": null,
+        "utility": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/Utilities/Bematech_Utility_v2.10.04_x64.exe",
+        "manual": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/Manuals/Bematech%20MP-4200.pdf"
+      }
+    },
+    {
+      "id": "bematech-mp-4200-th-adv",
+      "brand": "Bematech",
+      "model": "MP-4200 TH ADV",
+      "version": "6.0.1.0",
+      "note": null,
+      "logo": "assets/logos/bematech.png",
+      "downloads": {
+        "driver_x86": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Bematech/BematechSpoolerDrivers_x86_v6.0.1.0.exe",
+        "driver_x64": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Bematech/BematechSpoolerDrivers_x64_v6.0.1.0.exe",
+        "driver": null,
+        "utility": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/Utilities/Bematech_Utility_v2.10.04_x64.exe",
+        "manual": null
+      }
+    },
+    {
+      "id": "bematech-mp-5100-th",
+      "brand": "Bematech",
+      "model": "MP-5100 TH",
+      "version": "5.0.0.4",
+      "note": null,
+      "logo": "assets/logos/bematech.png",
+      "downloads": {
+        "driver_x86": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Bematech/BematechSpoolerDrivers_x86_v5.0.0.4.exe",
+        "driver_x64": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Bematech/BematechSpoolerDrivers_x64_v5.0.0.4.exe",
+        "driver": null,
+        "utility": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/Utilities/Bematech_Utility_v2.10.04_x64.exe",
+        "manual": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/Manuals/Bematech%20MP-5100.pdf"
+      }
+    },
+    {
+      "id": "bematech-mp-100s-th",
+      "brand": "Bematech",
+      "model": "MP-100S TH",
+      "version": "4.4.0.3",
+      "note": null,
+      "logo": "assets/logos/bematech.png",
+      "downloads": {
+        "driver_x86": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Bematech/BematechSpoolerDrivers_x86_v4.4.0.3.exe",
+        "driver_x64": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Bematech/BematechSpoolerDrivers_x64_v4.4.0.3.exe",
+        "driver": null,
+        "utility": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/Utilities/Bematech_Utility_v2.10.04_x64.exe",
+        "manual": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/Manuals/Bematech%20MP-100S.pdf"
+      }
+    },
+    {
+      "id": "bematech-pp-10",
+      "brand": "Bematech",
+      "model": "PP-10",
+      "version": "6.0.1.0",
+      "note": null,
+      "logo": "assets/logos/bematech.png",
+      "downloads": {
+        "driver_x86": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Bematech/BematechSpoolerDrivers_x86_v6.0.1.0.exe",
+        "driver_x64": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Bematech/BematechSpoolerDrivers_x64_v6.0.1.0.exe",
+        "driver": null,
+        "utility": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/Utilities/Bematech_Utility_v2.10.04_x64.exe",
+        "manual": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/Manuals/Bematech%20PP-10.pdf"
+      }
+    },
+    {
+      "id": "control-id-printid",
+      "brand": "Control ID",
+      "model": "PrintID",
+      "version": "1.1.10.2",
+      "note": null,
+      "logo": null,
+      "downloads": {
+        "driver_x86": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/PrintID/Print_iD_&_Print_iD_Touch_v1.1.10.2.exe",
+        "driver_x64": null,
+        "driver": null,
+        "utility": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/Utilities/PrintID_Utility_v1.0.exe",
+        "manual": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/Manuals/Control%20iD%20Print%20iD%20Touch.pdf"
+      }
+    },
+    {
+      "id": "control-id-printid-touch",
+      "brand": "Control ID",
+      "model": "PrintID Touch",
+      "version": "1.1.10.2",
+      "note": null,
+      "logo": null,
+      "downloads": {
+        "driver_x86": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/PrintID/Print_iD_&_Print_iD_Touch_v1.1.10.2.exe",
+        "driver_x64": null,
+        "driver": null,
+        "utility": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/Utilities/PrintID_Utility_v1.0.exe",
+        "manual": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/Manuals/Control%20iD%20Print%20iD.pdf"
+      }
+    },
+    {
+      "id": "daruma-dr700",
+      "brand": "Daruma",
+      "model": "DR700",
+      "version": "4.0.3.1",
+      "note": null,
+      "logo": null,
+      "downloads": {
+        "driver_x86": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Daruma/Daruma_700_Spooler_Driver_v4.0.3.1.exe",
+        "driver_x64": null,
+        "driver": null,
+        "utility": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/Utilities/Daruma_Utility_v2.20.9.exe",
+        "manual": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/Manuals/Daruma%20DR700.pdf"
+      }
+    },
+    {
+      "id": "daruma-dr800",
+      "brand": "Daruma",
+      "model": "DR800",
+      "version": "2.0.1.7",
+      "note": null,
+      "logo": null,
+      "downloads": {
+        "driver_x86": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Daruma/Daruma_800_Spooler_Driver_v2.0.1.7.exe",
+        "driver_x64": null,
+        "driver": null,
+        "utility": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/Utilities/Daruma_Utility_v2.20.9.exe",
+        "manual": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/Manuals/Daruma%20DR800.pdf"
+      }
+    },
+    {
+      "id": "daruma-fs700",
+      "brand": "Daruma",
+      "model": "FS700",
+      "version": "4.0.3.1",
+      "note": null,
+      "logo": null,
+      "downloads": {
+        "driver_x86": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Daruma/Daruma_700_Spooler_Driver_v4.0.3.1.exe",
+        "driver_x64": null,
+        "driver": null,
+        "utility": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/Utilities/Daruma_Utility_v2.20.9.exe",
+        "manual": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/Manuals/Daruma%20FS700.pdf"
+      }
+    },
+    {
+      "id": "daruma-fs800",
+      "brand": "Daruma",
+      "model": "FS800",
+      "version": "2.0.1.7",
+      "note": null,
+      "logo": null,
+      "downloads": {
+        "driver_x86": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Daruma/Daruma_800_Spooler_Driver_v2.0.1.7.exe",
+        "driver_x64": null,
+        "driver": null,
+        "utility": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/Utilities/Daruma_Utility_v2.20.9.exe",
+        "manual": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/Manuals/Daruma%20FS800.pdf"
+      }
+    },
+    {
+      "id": "dascom-dt-210",
+      "brand": "Dascom",
+      "model": "DT-210",
+      "version": "1.0.0.7",
+      "note": null,
+      "logo": null,
+      "downloads": {
+        "driver_x86": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Dascom/Dascom_DT-210_DT-230_Driver_v1.0.0.7.exe",
+        "driver_x64": null,
+        "driver": null,
+        "utility": null,
+        "manual": null
+      }
+    },
+    {
+      "id": "dascom-dt-230",
+      "brand": "Dascom",
+      "model": "DT-230",
+      "version": "1.0.0.7",
+      "note": null,
+      "logo": null,
+      "downloads": {
+        "driver_x86": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Dascom/Dascom_DT-210_DT-230_Driver_v1.0.0.7.exe",
+        "driver_x64": null,
+        "driver": null,
+        "utility": null,
+        "manual": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/Manuals/Dascom_DT-230.pdf"
+      }
+    },
+    {
+      "id": "diebold-tsp143mu",
+      "brand": "Diebold",
+      "model": "TSP143MU",
+      "version": "1.9.0.0",
+      "note": null,
+      "logo": "assets/logos/diebold.png",
+      "downloads": {
+        "driver_x86": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Diebold/Diebold_Printers_v1.34_drv_1.9.exe",
+        "driver_x64": null,
+        "driver": null,
+        "utility": null,
+        "manual": null
+      }
+    },
+    {
+      "id": "diebold-mecaf-perfecta",
+      "brand": "Diebold",
+      "model": "Mecaf Perfecta",
+      "version": "1.9.0.0",
+      "note": null,
+      "logo": "assets/logos/diebold.png",
+      "downloads": {
+        "driver_x86": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Diebold/Diebold_Printers_v1.34_drv_1.9.exe",
+        "driver_x64": null,
+        "driver": null,
+        "utility": null,
+        "manual": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/Manuals/Diebold%20Mecaf%20Perfecta.pdf"
+      }
+    },
+    {
+      "id": "diebold-im903tt",
+      "brand": "Diebold",
+      "model": "IM903TT",
+      "version": "1.0.1.0",
+      "note": null,
+      "logo": "assets/logos/diebold.png",
+      "downloads": {
+        "driver_x86": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Diebold/Diebold_IM903TT_1.0.1.exe",
+        "driver_x64": null,
+        "driver": null,
+        "utility": null,
+        "manual": null
+      }
+    },
+    {
+      "id": "diebold-im693h-002",
+      "brand": "Diebold",
+      "model": "IM693H-002",
+      "version": "1.9.0.0",
+      "note": null,
+      "logo": "assets/logos/diebold.png",
+      "downloads": {
+        "driver_x86": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Diebold/Diebold_Printers_v1.34_drv_1.9.exe",
+        "driver_x64": null,
+        "driver": null,
+        "utility": null,
+        "manual": null
+      }
+    },
+    {
+      "id": "diebold-im453hu",
+      "brand": "Diebold",
+      "model": "IM453HU",
+      "version": "1.9.0.0",
+      "note": null,
+      "logo": "assets/logos/diebold.png",
+      "downloads": {
+        "driver_x86": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Diebold/Diebold_Printers_v1.34_drv_1.9.exe",
+        "driver_x64": null,
+        "driver": null,
+        "utility": null,
+        "manual": null
+      }
+    },
+    {
+      "id": "diebold-im433td",
+      "brand": "Diebold",
+      "model": "IM433TD",
+      "version": "1.9.0.0",
+      "note": null,
+      "logo": "assets/logos/diebold.png",
+      "downloads": {
+        "driver_x86": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Diebold/Diebold_Printers_v1.34_drv_1.9.exe",
+        "driver_x64": null,
+        "driver": null,
+        "utility": null,
+        "manual": null
+      }
+    },
+    {
+      "id": "diebold-im113id",
+      "brand": "Diebold",
+      "model": "IM113ID",
+      "version": "1.9.0.0",
+      "note": null,
+      "logo": "assets/logos/diebold.png",
+      "downloads": {
+        "driver_x86": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Diebold/Diebold_Printers_v1.34_drv_1.9.exe",
+        "driver_x64": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Diebold/Diebold_IM113ID_v1.2.0.10_x64.exe",
+        "driver": null,
+        "utility": null,
+        "manual": null
+      }
+    },
+    {
+      "id": "diebold-im402td",
+      "brand": "Diebold",
+      "model": "IM402TD",
+      "version": "1.9.0.0",
+      "note": null,
+      "logo": "assets/logos/diebold.png",
+      "downloads": {
+        "driver_x86": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Diebold/Diebold_Printers_v1.34_drv_1.9.exe",
+        "driver_x64": null,
+        "driver": null,
+        "utility": null,
+        "manual": null
+      }
+    },
+    {
+      "id": "dimep-d-print-dual",
+      "brand": "Dimep",
+      "model": "D-Print Dual",
+      "version": "1.9.0.0",
+      "note": null,
+      "logo": null,
+      "downloads": {
+        "driver_x86": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Dimep/Dimep_D-PRINT_DUAL_v2.1.4.4.exe",
+        "driver_x64": null,
+        "driver": null,
+        "utility": null,
+        "manual": null
+      }
+    },
+    {
+      "id": "elgin-ix-i10",
+      "brand": "Elgin",
+      "model": "iX(i10)",
+      "version": "1.0.2.0",
+      "note": null,
+      "logo": "assets/logos/elgin.png",
+      "downloads": {
+        "driver_x86": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Elgin/Elgin_iX_v1.02.exe",
+        "driver_x64": null,
+        "driver": null,
+        "utility": null,
+        "manual": null
+      }
+    },
+    {
+      "id": "elgin-i7",
+      "brand": "Elgin",
+      "model": "i7",
+      "version": "1.7.3.0",
+      "note": null,
+      "logo": "assets/logos/elgin.png",
+      "downloads": {
+        "driver_x86": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Elgin/Elgin_i7_i9_v1.7.3.exe",
+        "driver_x64": null,
+        "driver": null,
+        "utility": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/Utilities/Elgin_i7-i8_Utility_v3.2.exe",
+        "manual": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/Manuals/Elgin%20i7.pdf"
+      }
+    },
+    {
+      "id": "elgin-i8",
+      "brand": "Elgin",
+      "model": "i8",
+      "version": "2.0.1.7",
+      "note": null,
+      "logo": "assets/logos/elgin.png",
+      "downloads": {
+        "driver_x86": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Elgin/Elgin_i8_v7.1.7.exe",
+        "driver_x64": null,
+        "driver": null,
+        "utility": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/Utilities/Elgin_i7-i8_Utility_v3.2.exe",
+        "manual": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/Manuals/Elgin%20i8.pdf"
+      }
+    },
+    {
+      "id": "elgin-i9",
+      "brand": "Elgin",
+      "model": "i9",
+      "version": "1.7.3.0",
+      "note": null,
+      "logo": "assets/logos/elgin.png",
+      "downloads": {
+        "driver_x86": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Elgin/Elgin_i7_i9_v1.7.3.exe",
+        "driver_x64": null,
+        "driver": null,
+        "utility": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/Utilities/Elgin_i9_Utility_v1.2.2.24.exe",
+        "manual": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/Manuals/Elgin%20i9.pdf"
+      }
+    },
+    {
+      "id": "elgin-vox",
+      "brand": "Elgin",
+      "model": "VOX",
+      "version": "1.25.0.0",
+      "note": null,
+      "logo": "assets/logos/elgin.png",
+      "downloads": {
+        "driver_x86": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Elgin/Elgin_VOX_V1.25.exe",
+        "driver_x64": null,
+        "driver": null,
+        "utility": null,
+        "manual": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/Manuals/Elgin%20VOX.pdf"
+      }
+    },
+    {
+      "id": "elgin-vox-plus",
+      "brand": "Elgin",
+      "model": "VOX+",
+      "version": "1.25.0.0",
+      "note": null,
+      "logo": "assets/logos/elgin.png",
+      "downloads": {
+        "driver_x86": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Elgin/Elgin_VOX_V1.25.exe",
+        "driver_x64": null,
+        "driver": null,
+        "utility": null,
+        "manual": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/Manuals/Elgin%20VOX%2B.pdf"
+      }
+    },
+    {
+      "id": "elgin-nix",
+      "brand": "Elgin",
+      "model": "NIX",
+      "version": "3.3.0.0",
+      "note": null,
+      "logo": "assets/logos/elgin.png",
+      "downloads": {
+        "driver_x86": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Elgin/Elgin_NIX_Driver_v2.3.0.0.exe",
+        "driver_x64": null,
+        "driver": null,
+        "utility": null,
+        "manual": null
+      }
+    },
+    {
+      "id": "epson-tm-t20",
+      "brand": "Epson",
+      "model": "TM-T20",
+      "version": "5.6.0.0",
+      "note": null,
+      "logo": "assets/logos/Epson.png",
+      "downloads": {
+        "driver_x86": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Epson/Epson_TM-T20_v5.6.0.0.exe",
+        "driver_x64": null,
+        "driver": null,
+        "utility": null,
+        "manual": null
+      }
+    },
+    {
+      "id": "epson-tm-t20x",
+      "brand": "Epson",
+      "model": "TM-T20X",
+      "version": "6.1.0.0",
+      "note": null,
+      "logo": "assets/logos/Epson.png",
+      "downloads": {
+        "driver_x86": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Epson/Epson_TM-T20X_v6.1.0.0.exe",
+        "driver_x64": null,
+        "driver": null,
+        "utility": null,
+        "manual": null
+      }
+    },
+    {
+      "id": "epson-tm-t81",
+      "brand": "Epson",
+      "model": "TM-T81",
+      "version": "15.0.0.498",
+      "note": null,
+      "logo": "assets/logos/Epson.png",
+      "downloads": {
+        "driver_x86": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Epson/Epson_TM-T81_v15.0.0.498.exe",
+        "driver_x64": null,
+        "driver": null,
+        "utility": null,
+        "manual": null
+      }
+    },
+    {
+      "id": "epson-tm-t88-iii",
+      "brand": "Epson",
+      "model": "TM-T88 III",
+      "version": "4.0.0.0",
+      "note": null,
+      "logo": "assets/logos/Epson.png",
+      "downloads": {
+        "driver_x86": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Epson/Epson_TM-T88_III_v4.exe",
+        "driver_x64": null,
+        "driver": null,
+        "utility": null,
+        "manual": null,
+        "virtualcom": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Epson/Epson_TM-T88_III_VirtualPort.exe"
+      }
+    },
+    {
+      "id": "epson-tm-t88-iv",
+      "brand": "Epson",
+      "model": "TM-T88 IV",
+      "version": "4.0.0.0",
+      "note": null,
+      "logo": "assets/logos/Epson.png",
+      "downloads": {
+        "driver_x86": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Epson/Epson_TM-T88_IV_4.0.0.0.exe",
+        "driver_x64": null,
+        "driver": null,
+        "utility": null,
+        "manual": null
+      }
+    },
+    {
+      "id": "epson-tm-t88-v",
+      "brand": "Epson",
+      "model": "TM-T88 V",
+      "version": "5.6.0.0",
+      "note": null,
+      "logo": "assets/logos/Epson.png",
+      "downloads": {
+        "driver_x86": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Epson/Epson_TM-T88_V_v5.6.0.0.exe",
+        "driver_x64": null,
+        "driver": null,
+        "utility": null,
+        "manual": null
+      }
+    },
+    {
+      "id": "epson-tm-t88-vi",
+      "brand": "Epson",
+      "model": "TM-T88 VI",
+      "version": "5.11.0.0",
+      "note": null,
+      "logo": "assets/logos/Epson.png",
+      "downloads": {
+        "driver_x86": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Epson/Epson_TM-T88_VI_v5.11.0.0.exe",
+        "driver_x64": null,
+        "driver": null,
+        "utility": null,
+        "manual": null
+      }
+    },
+    {
+      "id": "epson-tm-t88-vii",
+      "brand": "Epson",
+      "model": "TM-T88 VII",
+      "version": "6.7.1.0",
+      "note": null,
+      "logo": "assets/logos/Epson.png",
+      "downloads": {
+        "driver_x86": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Epson/Epson_TM-T88_VII_Driver_v6.7.1.0.exe",
+        "driver_x64": null,
+        "driver": null,
+        "utility": null,
+        "manual": null
+      }
+    },
+    {
+      "id": "evadin-ep-26m",
+      "brand": "Evadin",
+      "model": "EP-26M",
+      "version": "11.3.0.0",
+      "note": null,
+      "logo": "assets/logos/Evadin.png",
+      "downloads": {
+        "driver_x86": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/POS/POS_Printer_Driver_Setup_v11.3.0.0.exe",
+        "driver_x64": null,
+        "driver": null,
+        "utility": null,
+        "manual": null
+      }
+    },
+    {
+      "id": "feasso-f-imter-01",
+      "brand": "Feasso",
+      "model": "F-IMTER-01",
+      "version": "1.7.0.0",
+      "note": null,
+      "logo": null,
+      "downloads": {
+        "driver_x86": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Feasso/Feasso_F-IMTER-01_Driver_v1.7.exe",
+        "driver_x64": null,
+        "driver": null,
+        "utility": null,
+        "manual": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/ee0aee36e858aeb05141eb49a0330e9daf73b553/printers/Feasso/Feasso%20F-IMTER01.pdf"
+      }
+    },
+    {
+      "id": "feasso-f-imter-02",
+      "brand": "Feasso",
+      "model": "F-IMTER-02",
+      "version": "2.0.0.0",
+      "note": null,
+      "logo": null,
+      "downloads": {
+        "driver_x86": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Feasso/Feasso_F-IMTER-02_Driver_v2.0.exe",
+        "driver_x64": null,
+        "driver": null,
+        "utility": null,
+        "manual": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/ee0aee36e858aeb05141eb49a0330e9daf73b553/printers/Feasso/Feasso%20F-IMTER02.pdf"
+      }
+    },
+    {
+      "id": "feasso-f-imter-03",
+      "brand": "Feasso",
+      "model": "F-IMTER-03",
+      "version": "1.5.0.0",
+      "note": null,
+      "logo": null,
+      "downloads": {
+        "driver_x86": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Feasso/Feasso_F-IMTER-03_Driver_v1.5.exe",
+        "driver_x64": null,
+        "driver": null,
+        "utility": null,
+        "manual": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/ee0aee36e858aeb05141eb49a0330e9daf73b553/printers/Feasso/Feasso%20F-IMTER%2003.pdf"
+      }
+    },
+    {
+      "id": "gainscha-todos",
+      "brand": "Gainscha",
+      "model": "Todos",
+      "version": "2020.1",
+      "note": null,
+      "logo": null,
+      "downloads": {
+        "driver_x86": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Gainscha/Gainscha_GPrinterDrivers_v2020.1.exe",
+        "driver_x64": null,
+        "driver": null,
+        "utility": null,
+        "manual": null
+      }
+    },
+    {
+      "id": "gertec-g250",
+      "brand": "Gertec",
+      "model": "G250",
+      "version": "1.1.0.0",
+      "note": null,
+      "logo": null,
+      "downloads": {
+        "driver_x86": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Gertec/Driver-G250-Spooler_VCOM-v1.1.exe",
+        "driver_x64": null,
+        "driver": null,
+        "utility": null,
+        "manual": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/Manuals/Gertec%20G250.pdf"
+      }
+    },
+    {
+      "id": "jetway-jmp-100",
+      "brand": "Jetway",
+      "model": "JMP-100",
+      "version": "2.61J.0.0",
+      "note": null,
+      "logo": null,
+      "downloads": {
+        "driver_x86": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Jetway/Jetway_JMP-100_Driver_v2.61J.exe",
+        "driver_x64": null,
+        "driver": null,
+        "utility": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/Utilities/Jetway_JMP-100_PrinterTool.zip",
+        "manual": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/Manuals/Jetway%20JMP-100.pdf",
+        "usb_serial": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/Utilities/Jetway_JMP-100_USB_Serial.zip"
+      }
+    },
+    {
+      "id": "jetway-jp-500",
+      "brand": "Jetway",
+      "model": "JP-500",
+      "version": "7.17.0.0",
+      "note": null,
+      "logo": null,
+      "downloads": {
+        "driver_x86": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Jetway/Jetway_JP-500_Printer_Driver_v7.17.exe",
+        "driver_x64": null,
+        "driver": null,
+        "utility": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/Utilities/Jetway_JP-500_PrinterTest.zip",
+        "manual": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/Manuals/Jetway%20JP-500.pdf",
+        "usb_serial": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/Utilities/Jetway_JP-500_Driver_USB_Serial.exe"
+      }
+    },
+    {
+      "id": "jetway-jp-800",
+      "brand": "Jetway",
+      "model": "JP-800",
+      "version": "2.38E.0.0",
+      "note": null,
+      "logo": null,
+      "downloads": {
+        "driver_x86": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Jetway/Jetway_JP-800_PrinterDriver_v2.38E.exe",
+        "driver_x64": null,
+        "driver": null,
+        "utility": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/Utilities/Jetway_JP-800_PrinterTool.zip",
+        "manual": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/Manuals/Jetway%20JP-800.pdf",
+        "usb_serial": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/Utilities/Jetway_JP-800_PL23XX-M_LogoDriver_Setup.exe"
+      }
+    },
+    {
+      "id": "ledtec-pmf",
+      "brand": "Ledtec",
+      "model": "PMF",
+      "version": "1.0.0.0",
+      "note": null,
+      "logo": null,
+      "downloads": {
+        "driver_x86": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Ledtec/ENGWORKS_Printers_Win7_x86.exe",
+        "driver_x64": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Ledtec/ENGWORKSPrinters_Win8_10_x64.exe",
+        "driver": null,
+        "utility": null,
+        "manual": null
+      }
+    },
+    {
+      "id": "mafra-mafra",
+      "brand": "Mafra",
+      "model": "Mafra",
+      "version": "11.3.0.0",
+      "note": null,
+      "logo": null,
+      "downloads": {
+        "driver_x86": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/POS/POS_Printer_Driver_Setup_v11.3.0.0.exe",
+        "driver_x64": null,
+        "driver": null,
+        "utility": null,
+        "manual": null
+      }
+    },
+    {
+      "id": "menno-it-250",
+      "brand": "Menno",
+      "model": "IT 250",
+      "version": "2.52",
+      "note": null,
+      "logo": null,
+      "downloads": {
+        "driver_x86": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Menno/Menno_Printer_Driver_v2.52.exe",
+        "driver_x64": null,
+        "driver": null,
+        "utility": null,
+        "manual": null
+      }
+    },
+    {
+      "id": "menno-itd-250",
+      "brand": "Menno",
+      "model": "iTD 250",
+      "version": "2.52",
+      "note": null,
+      "logo": null,
+      "downloads": {
+        "driver_x86": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Menno/Menno_Printer_Driver_v2.52.exe",
+        "driver_x64": null,
+        "driver": null,
+        "utility": null,
+        "manual": null
+      }
+    },
+    {
+      "id": "menno-lt56050",
+      "brand": "Menno",
+      "model": "LT56050",
+      "version": "2.52",
+      "note": null,
+      "logo": null,
+      "downloads": {
+        "driver_x86": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Menno/Menno_Printer_Driver_v2.52.exe",
+        "driver_x64": null,
+        "driver": null,
+        "utility": null,
+        "manual": null
+      }
+    },
+    {
+      "id": "menno-lt76050",
+      "brand": "Menno",
+      "model": "LT76050",
+      "version": "2.52",
+      "note": null,
+      "logo": null,
+      "downloads": {
+        "driver_x86": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Menno/Menno_Printer_Driver_v2.52.exe",
+        "driver_x64": null,
+        "driver": null,
+        "utility": null,
+        "manual": null
+      }
+    },
+    {
+      "id": "oi-vida-oi-58h",
+      "brand": "Oi Vida",
+      "model": "OI-58H",
+      "version": "11.3.0.0",
+      "note": null,
+      "logo": null,
+      "downloads": {
+        "driver_x86": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/POS/POS_Printer_Driver_Setup_v11.3.0.0.exe",
+        "driver_x64": null,
+        "driver": null,
+        "utility": null,
+        "manual": null
+      }
+    },
+    {
+      "id": "oi-vida-oi-1005",
+      "brand": "Oi Vida",
+      "model": "OI-1005",
+      "version": "11.3.0.0",
+      "note": null,
+      "logo": null,
+      "downloads": {
+        "driver_x86": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/POS/POS_Printer_Driver_Setup_v11.3.0.0.exe",
+        "driver_x64": null,
+        "driver": null,
+        "utility": null,
+        "manual": null
+      }
+    },
+    {
+      "id": "oi-vida-oi-1007",
+      "brand": "Oi Vida",
+      "model": "OI-1007",
+      "version": "11.3.0.0",
+      "note": null,
+      "logo": null,
+      "downloads": {
+        "driver_x86": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/POS/POS_Printer_Driver_Setup_v11.3.0.0.exe",
+        "driver_x64": null,
+        "driver": null,
+        "utility": null,
+        "manual": null
+      }
+    },
+    {
+      "id": "oi-vida-oi-1006",
+      "brand": "Oi Vida",
+      "model": "OI-1006",
+      "version": "11.3.0.0",
+      "note": null,
+      "logo": null,
+      "downloads": {
+        "driver_x86": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/POS/POS_Printer_Driver_Setup_v11.3.0.0.exe",
+        "driver_x64": null,
+        "driver": null,
+        "utility": null,
+        "manual": null
+      }
+    },
+    {
+      "id": "perto-pertoprinter",
+      "brand": "Perto",
+      "model": "PertoPrinter",
+      "version": "2.5.0.0",
+      "note": null,
+      "logo": null,
+      "downloads": {
+        "driver_x86": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/PertoPrinter/PertoPrinter_Driver_2.5.exe",
+        "driver_x64": null,
+        "driver": null,
+        "utility": null,
+        "manual": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/Manuals/Perto%20PertoPrinter.pdf"
+      }
+    },
+    {
+      "id": "pos-pos58",
+      "brand": "POS",
+      "model": "POS58",
+      "version": "11.3.0.0",
+      "note": null,
+      "logo": null,
+      "downloads": {
+        "driver_x86": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/POS/POS_Printer_Driver_Setup_v11.3.0.0.exe",
+        "driver_x64": null,
+        "driver": null,
+        "utility": null,
+        "manual": null
+      }
+    },
+    {
+      "id": "pos-pos80",
+      "brand": "POS",
+      "model": "POS80",
+      "version": "11.3.0.0",
+      "note": null,
+      "logo": null,
+      "downloads": {
+        "driver_x86": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/POS/POS_Printer_Driver_Setup_v11.3.0.0.exe",
+        "driver_x64": null,
+        "driver": null,
+        "utility": null,
+        "manual": null
+      }
+    },
+    {
+      "id": "star-bsc10",
+      "brand": "Star",
+      "model": "BSC10",
+      "version": "2.1.0",
+      "note": null,
+      "logo": null,
+      "downloads": {
+        "driver_x86": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Star/Star_BSC10_Drivers_v2.1_x86.exe",
+        "driver_x64": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Star/Star_BSC10_Drivers_v2.1_x64.exe",
+        "driver": null,
+        "utility": null,
+        "manual": null
+      }
+    },
+    {
+      "id": "star-fvp10",
+      "brand": "Star",
+      "model": "FVP10",
+      "version": "3.7.2",
+      "note": null,
+      "logo": null,
+      "downloads": {
+        "driver_x86": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Star/Star_PrinterDrivers_x86_v3.7.2.exe",
+        "driver_x64": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Star/Star_PrinterDrivers_x64_v3.7.2.exe",
+        "driver": null,
+        "utility": null,
+        "manual": null
+      }
+    },
+    {
+      "id": "star-mcp20",
+      "brand": "Star",
+      "model": "MCP20",
+      "version": "3.1.1",
+      "note": null,
+      "logo": null,
+      "downloads": {
+        "driver_x86": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Star/Star_PrinterDrivers_x86_v3.1.1.exe",
+        "driver_x64": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Star/Star_PrinterDrivers_x64_v3.1.1.exe",
+        "driver": null,
+        "utility": null,
+        "manual": null
+      }
+    },
+    {
+      "id": "star-mcp21",
+      "brand": "Star",
+      "model": "MCP21",
+      "version": "3.1.1",
+      "note": null,
+      "logo": null,
+      "downloads": {
+        "driver_x86": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Star/Star_PrinterDrivers_x86_v3.1.1.exe",
+        "driver_x64": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Star/Star_PrinterDrivers_x64_v3.1.1.exe",
+        "driver": null,
+        "utility": null,
+        "manual": null
+      }
+    },
+    {
+      "id": "star-mcp30",
+      "brand": "Star",
+      "model": "MCP30",
+      "version": "3.1.1",
+      "note": null,
+      "logo": null,
+      "downloads": {
+        "driver_x86": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Star/Star_PrinterDrivers_x86_v3.1.1.exe",
+        "driver_x64": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Star/Star_PrinterDrivers_x64_v3.1.1.exe",
+        "driver": null,
+        "utility": null,
+        "manual": null
+      }
+    },
+    {
+      "id": "star-mcp31",
+      "brand": "Star",
+      "model": "MCP31",
+      "version": "3.1.1",
+      "note": null,
+      "logo": null,
+      "downloads": {
+        "driver_x86": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Star/Star_PrinterDrivers_x86_v3.1.1.exe",
+        "driver_x64": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Star/Star_PrinterDrivers_x64_v3.1.1.exe",
+        "driver": null,
+        "utility": null,
+        "manual": null
+      }
+    },
+    {
+      "id": "star-pop10",
+      "brand": "Star",
+      "model": "POP10",
+      "version": "3.1.1",
+      "note": null,
+      "logo": null,
+      "downloads": {
+        "driver_x86": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Star/Star_PrinterDrivers_x86_v3.1.1.exe",
+        "driver_x64": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Star/Star_PrinterDrivers_x64_v3.1.1.exe",
+        "driver": null,
+        "utility": null,
+        "manual": null
+      }
+    },
+    {
+      "id": "star-sp512",
+      "brand": "Star",
+      "model": "SP512",
+      "version": "3.7.2",
+      "note": null,
+      "logo": null,
+      "downloads": {
+        "driver_x86": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Star/Star_PrinterDrivers_x86_v3.7.2.exe",
+        "driver_x64": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Star/Star_PrinterDrivers_x64_v3.7.2.exe",
+        "driver": null,
+        "utility": null,
+        "manual": null
+      }
+    },
+    {
+      "id": "star-sp542",
+      "brand": "Star",
+      "model": "SP542",
+      "version": "3.7.2",
+      "note": null,
+      "logo": null,
+      "downloads": {
+        "driver_x86": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Star/Star_PrinterDrivers_x86_v3.7.2.exe",
+        "driver_x64": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Star/Star_PrinterDrivers_x64_v3.7.2.exe",
+        "driver": null,
+        "utility": null,
+        "manual": null
+      }
+    },
+    {
+      "id": "star-sp712",
+      "brand": "Star",
+      "model": "SP712",
+      "version": "3.7.2",
+      "note": null,
+      "logo": null,
+      "downloads": {
+        "driver_x86": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Star/Star_PrinterDrivers_x86_v3.7.2.exe",
+        "driver_x64": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Star/Star_PrinterDrivers_x64_v3.7.2.exe",
+        "driver": null,
+        "utility": null,
+        "manual": null
+      }
+    },
+    {
+      "id": "star-sp717",
+      "brand": "Star",
+      "model": "SP717",
+      "version": "3.7.2",
+      "note": null,
+      "logo": null,
+      "downloads": {
+        "driver_x86": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Star/Star_PrinterDrivers_x86_v3.7.2.exe",
+        "driver_x64": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Star/Star_PrinterDrivers_x64_v3.7.2.exe",
+        "driver": null,
+        "utility": null,
+        "manual": null
+      }
+    },
+    {
+      "id": "star-sp742",
+      "brand": "Star",
+      "model": "SP742",
+      "version": "3.7.2",
+      "note": null,
+      "logo": null,
+      "downloads": {
+        "driver_x86": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Star/Star_PrinterDrivers_x86_v3.7.2.exe",
+        "driver_x64": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Star/Star_PrinterDrivers_x64_v3.7.2.exe",
+        "driver": null,
+        "utility": null,
+        "manual": null
+      }
+    },
+    {
+      "id": "star-sp747",
+      "brand": "Star",
+      "model": "SP747",
+      "version": "3.7.2",
+      "note": null,
+      "logo": null,
+      "downloads": {
+        "driver_x86": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Star/Star_PrinterDrivers_x86_v3.7.2.exe",
+        "driver_x64": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Star/Star_PrinterDrivers_x64_v3.7.2.exe",
+        "driver": null,
+        "utility": null,
+        "manual": null
+      }
+    },
+    {
+      "id": "star-tsp043",
+      "brand": "Star",
+      "model": "TSP043",
+      "version": "2.1.0",
+      "note": null,
+      "logo": null,
+      "downloads": {
+        "driver_x86": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Star/Star_PrinterDrivers_TSP043_x86_v2.1.exe",
+        "driver_x64": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Star/Star_PrinterDrivers_TSP043_x64_v2.1.exe",
+        "driver": null,
+        "utility": null,
+        "manual": null
+      }
+    },
+    {
+      "id": "star-tsp143ivue",
+      "brand": "Star",
+      "model": "TSP143IVUE",
+      "version": "3.1.1",
+      "note": null,
+      "logo": null,
+      "downloads": {
+        "driver_x86": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Star/Star_PrinterDrivers_x86_v3.1.1.exe",
+        "driver_x64": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Star/Star_PrinterDrivers_x64_v3.1.1.exe",
+        "driver": null,
+        "utility": null,
+        "manual": null
+      }
+    },
+    {
+      "id": "star-tsp650ii",
+      "brand": "Star",
+      "model": "TSP650II",
+      "version": "3.7.2",
+      "note": null,
+      "logo": null,
+      "downloads": {
+        "driver_x86": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Star/Star_PrinterDrivers_x86_v3.7.2.exe",
+        "driver_x64": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Star/Star_PrinterDrivers_x64_v3.7.2.exe",
+        "driver": null,
+        "utility": null,
+        "manual": null
+      }
+    },
+    {
+      "id": "star-tsp700ii",
+      "brand": "Star",
+      "model": "TSP700II",
+      "version": "3.7.2",
+      "note": null,
+      "logo": null,
+      "downloads": {
+        "driver_x86": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Star/Star_PrinterDrivers_x86_v3.7.2.exe",
+        "driver_x64": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Star/Star_PrinterDrivers_x64_v3.7.2.exe",
+        "driver": null,
+        "utility": null,
+        "manual": null
+      }
+    },
+    {
+      "id": "star-tsp800ii",
+      "brand": "Star",
+      "model": "TSP800II",
+      "version": "3.7.2",
+      "note": null,
+      "logo": null,
+      "downloads": {
+        "driver_x86": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Star/Star_PrinterDrivers_x86_v3.7.2.exe",
+        "driver_x64": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Star/Star_PrinterDrivers_x64_v3.7.2.exe",
+        "driver": null,
+        "utility": null,
+        "manual": null
+      }
+    },
+    {
+      "id": "sweda-si-150",
+      "brand": "Sweda",
+      "model": "SI-150",
+      "version": "1.0.0.1",
+      "note": null,
+      "logo": null,
+      "downloads": {
+        "driver_x86": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Sweda/Sweda_SI-150_SI-250_Drivers_v1.001.exe",
+        "driver_x64": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Sweda/Sweda_SI-150_SI-250_Drivers_v1.001.exe",
+        "driver": null,
+        "utility": null,
+        "manual": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/Manuals/Sweda%20SI-150.pdf"
+      }
+    },
+    {
+      "id": "sweda-si-250",
+      "brand": "Sweda",
+      "model": "SI-250",
+      "version": "1.0.0.1",
+      "note": null,
+      "logo": null,
+      "downloads": {
+        "driver_x86": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Sweda/Sweda_SI-150_SI-250_Drivers_v1.001.exe",
+        "driver_x64": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Sweda/Sweda_SI-150_SI-250_Drivers_v1.001.exe",
+        "driver": null,
+        "utility": null,
+        "manual": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/Manuals/Sweda%20SI-250.pdf"
+      }
+    },
+    {
+      "id": "sweda-si-300l",
+      "brand": "Sweda",
+      "model": "SI-300L",
+      "version": "1.2.0.0",
+      "note": null,
+      "logo": null,
+      "downloads": {
+        "driver_x86": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Sweda/Sweda_SI-300_SI-300E_SI-300W_v1.2.0.exe",
+        "driver_x64": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Sweda/Sweda_SI-300_SI-300E_SI-300W_v1.2.0.exe",
+        "driver": null,
+        "utility": null,
+        "manual": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/Manuals/Sweda%20SI-300-L-S-W.pdf"
+      }
+    },
+    {
+      "id": "sweda-si-300s",
+      "brand": "Sweda",
+      "model": "SI-300S",
+      "version": "1.2.0.0",
+      "note": null,
+      "logo": null,
+      "downloads": {
+        "driver_x86": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Sweda/Sweda_SI-300_SI-300E_SI-300W_v1.2.0.exe",
+        "driver_x64": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Sweda/Sweda_SI-300_SI-300E_SI-300W_v1.2.0.exe",
+        "driver": null,
+        "utility": null,
+        "manual": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/Manuals/Sweda%20SI-300-L-S-W.pdf"
+      }
+    },
+    {
+      "id": "sweda-si-300e",
+      "brand": "Sweda",
+      "model": "SI-300E",
+      "version": "1.2.0.0",
+      "note": null,
+      "logo": null,
+      "downloads": {
+        "driver_x86": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Sweda/Sweda_SI-300_SI-300E_SI-300W_v1.2.0.exe",
+        "driver_x64": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Sweda/Sweda_SI-300_SI-300E_SI-300W_v1.2.0.exe",
+        "driver": null,
+        "utility": null,
+        "manual": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/Manuals/Sweda%20SI-300-L-S-W.pdf"
+      }
+    },
+    {
+      "id": "sweda-si300w",
+      "brand": "Sweda",
+      "model": "SI300W",
+      "version": "1.2.0.0",
+      "note": null,
+      "logo": null,
+      "downloads": {
+        "driver_x86": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Sweda/Sweda_SI-300_SI-300E_SI-300W_v1.2.0.exe",
+        "driver_x64": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Sweda/Sweda_SI-300_SI-300E_SI-300W_v1.2.0.exe",
+        "driver": null,
+        "utility": null,
+        "manual": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/Manuals/Sweda%20SI-300-L-S-W.pdf"
+      }
+    },
+    {
+      "id": "tanca-tmp-500",
+      "brand": "Tanca",
+      "model": "TMP-500",
+      "version": "2.61T.0.0",
+      "note": null,
+      "logo": null,
+      "downloads": {
+        "driver_x86": null,
+        "driver_x64": null,
+        "driver": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Tanca/Tanca_TMP-500_v2.61T.exe",
+        "utility": null,
+        "manual": null
+      }
+    },
+    {
+      "id": "tanca-tp-450",
+      "brand": "Tanca",
+      "model": "TP-450",
+      "version": "2.29E.0",
+      "note": null,
+      "logo": null,
+      "downloads": {
+        "driver_x86": null,
+        "driver_x64": null,
+        "driver": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Tanca/Tanca_TP-450_Driver_v2.29E.exe",
+        "utility": null,
+        "manual": null
+      }
+    },
+    {
+      "id": "tanca-tp-509",
+      "brand": "Tanca",
+      "model": "TP-509",
+      "version": "2.62.0.0",
+      "note": null,
+      "logo": null,
+      "downloads": {
+        "driver_x86": null,
+        "driver_x64": null,
+        "driver": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Tanca/Tanca_TP-509_DriverInstall_v2.62.exe",
+        "utility": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/Utilities/Tanca_TP-509_PrinterTool_v2.22.exe",
+        "manual": null
+      }
+    },
+    {
+      "id": "tanca-tp-550",
+      "brand": "Tanca",
+      "model": "TP-550",
+      "version": "8.1.1.2",
+      "note": null,
+      "logo": null,
+      "downloads": {
+        "driver_x86": null,
+        "driver_x64": null,
+        "driver": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Tanca/Tanca_TP-550_Printer_Driver_v8.1.1.2.exe",
+        "utility": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/Utilities/Tanca_TP-550_PrinterTool.exe",
+        "manual": null
+      }
+    },
+    {
+      "id": "tanca-tp-620",
+      "brand": "Tanca",
+      "model": "TP-620",
+      "version": "6.1.0.0",
+      "note": null,
+      "logo": null,
+      "downloads": {
+        "driver_x86": null,
+        "driver_x64": null,
+        "driver": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Tanca/Tanca_TP-620_Driver_v6.1.0.exe",
+        "utility": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/Utilities/Tanca_TP-620_Utility_v3.2.0.1.exe",
+        "manual": null
+      }
+    },
+    {
+      "id": "tanca-tp-650",
+      "brand": "Tanca",
+      "model": "TP-650",
+      "version": "2.11.0.0",
+      "note": null,
+      "logo": null,
+      "downloads": {
+        "driver_x86": null,
+        "driver_x64": null,
+        "driver": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Tanca/Tanca_TP-650_DriverInstall_v2.11.exe",
+        "utility": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/Utilities/Tanca_TP-650_PrinterTool_1.48E.exe",
+        "manual": null
+      }
+    },
+    {
+      "id": "waytec-wp-50",
+      "brand": "Waytec",
+      "model": "WP-50",
+      "version": "7.17.0.0",
+      "note": null,
+      "logo": null,
+      "downloads": {
+        "driver_x86": null,
+        "driver_x64": null,
+        "driver": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Waytec/WayTec_WP-50_Driver_v7.17.50.exe",
+        "utility": null,
+        "manual": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/c7c765698f77fc6cbf4338af53eb7f9281705d39/Manuals/Waytec_WP-50.pdf"
+      }
+    },
+    {
+      "id": "waytec-wp-100",
+      "brand": "Waytec",
+      "model": "WP-100",
+      "version": "7.17.0.0",
+      "note": null,
+      "logo": null,
+      "downloads": {
+        "driver_x86": null,
+        "driver_x64": null,
+        "driver": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/main/printers/Waytec/Waytec_WP-100_Driver_v7.17.exe",
+        "utility": null,
+        "manual": "https://raw.githubusercontent.com/brunopeeeh/drivers_impressora/c7c765698f77fc6cbf4338af53eb7f9281705d39/Manuals/Waytec_WP-50.pdf"
+      }
+    }
+  ]
+}
