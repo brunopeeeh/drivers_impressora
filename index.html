@@ -1,80 +1,78 @@
 <!DOCTYPE html>
 <html lang="pt-BR" class="h-full">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Terminais e Impressoras - Drivers & Softwares</title>
-    <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        'brand-bg': '#83CEF6',
-                        'brand-text': '#0D547F',
-                        'brand-hover': '#eaf6fd',
-                    },
-                    fontFamily: {
-                        sans: ['Inter', 'system-ui', 'sans-serif'],
-                    }
-                }
-            }
-        }
-    </script>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Drivers de Impressoras — busca rápida</title>
+<meta name="description" content="Catálogo interno de drivers, utilitários e manuais de impressoras térmicas.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%230D547F'/%3E%3Cpath d='M9 12V7h14v5M9 22h14v3H9zM7 12h18v8h-3v-4H10v4H7z' fill='%2383CEF6'/%3E%3C/svg%3E">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        'brand-bg': '#83CEF6',
+        'brand-text': '#0D547F',
+        'brand-hover': '#eaf6fd',
+        'brand-ink': '#083754',
+        'brand-muted': '#475569'
+      },
+      fontFamily: { sans: ['Inter', 'system-ui', 'sans-serif'] }
+    }
+  }
+}
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
-<body class="bg-brand-bg text-brand-text h-full flex flex-col font-sans antialiased overflow-hidden">
-    
-    <!-- Header -->
-    <header class="bg-white border-b-2 border-brand-text/20 shadow-[0_4px_0_0_rgba(13,84,127,0.1)] px-6 py-4 flex items-center justify-between z-10 shrink-0">
-        <div class="flex items-center gap-3">
-            <svg class="w-8 h-8 text-brand-text" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z"></path></svg>
-            <h1 class="text-2xl font-bold tracking-tight">Central de Drivers</h1>
-        </div>
-        <div class="text-sm font-medium opacity-80">
-            Repositório Oficial
-        </div>
-    </header>
+<body class="bg-brand-bg text-brand-ink min-h-full font-sans antialiased">
 
-    <!-- Main Layout: Sidebar + Content -->
-    <div class="flex flex-1 overflow-hidden p-6 gap-6">
-        
-        <!-- Sidebar: Lista de Pastas -->
-        <aside class="w-80 bg-white border-2 border-brand-text shadow-[4px_4px_0_0_#0D547F] rounded-sm flex flex-col overflow-hidden shrink-0">
-            <div class="bg-brand-text text-white px-4 py-3 border-b-2 border-brand-text flex justify-between items-center shrink-0">
-                <h2 class="font-semibold text-sm uppercase tracking-wider">Fabricantes / Modelos</h2>
-                <div id="loading-folders" class="hidden">
-                    <svg class="animate-spin h-4 w-4 text-white" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"><circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle><path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path></svg>
-                </div>
-            </div>
-            <div class="flex-1 overflow-y-auto p-2 scrollbar-thin">
-                <ul id="impressoras-list" class="space-y-1">
-                    <!-- Dinâmico via script.js -->
-                </ul>
-            </div>
-        </aside>
+<a href="#results" class="skip-link">Pular para os resultados</a>
 
-        <!-- Content: Visualização dos Arquivos -->
-        <main class="flex-1 bg-white border-2 border-brand-text shadow-[4px_4px_0_0_#0D547F] rounded-sm flex flex-col overflow-hidden">
-            <div id="results-header-container" class="bg-brand-hover border-b-2 border-brand-text px-6 py-4 shrink-0 flex items-center justify-between">
-                <div>
-                    <h2 id="results-title" class="text-xl font-bold text-brand-text">Selecione uma impressora</h2>
-                    <p id="results-subtitle" class="text-sm opacity-75 mt-1">Os arquivos e utilitários aparecerão aqui.</p>
-                </div>
-            </div>
-            
-            <div id="results" class="flex-1 overflow-y-auto p-6 scrollbar-thin">
-                <div class="flex flex-col items-center justify-center h-full text-center opacity-50 space-y-4">
-                    <svg class="w-16 h-16" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 13h6m-3-3v6m-9 1V7a2 2 0 012-2h6l2 2h6a2 2 0 012 2v8a2 2 0 01-2 2H5a2 2 0 01-2-2z"></path></svg>
-                    <p class="text-lg font-medium">Nenhum diretório selecionado</p>
-                </div>
-            </div>
-        </main>
-        
+<header class="sticky top-0 z-30 bg-white border-b-2 border-brand-text">
+  <div class="max-w-6xl mx-auto px-4 py-3 flex items-center gap-4">
+    <div class="flex items-center gap-2.5 shrink-0">
+      <span class="w-9 h-9 bg-brand-text text-white flex items-center justify-center rounded-sm shadow-[2px_2px_0_0_#83CEF6]" aria-hidden="true">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z"/></svg>
+      </span>
+      <h1 class="text-base font-extrabold tracking-tight text-brand-text leading-none hidden sm:block">Drivers de<br>Impressoras</h1>
     </div>
 
-    <script src="script.js"></script>
+    <div class="flex-1 relative">
+      <label for="q" class="sr-only">Buscar impressora por modelo, marca, versão ou observação</label>
+      <svg class="w-5 h-5 text-brand-text absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+      <input id="q" type="search" autocomplete="off" spellcheck="false" enterkeyhint="go"
+        placeholder="Digite o modelo da impressora…"
+        aria-describedby="q-help" aria-controls="results" role="combobox" aria-expanded="true" aria-autocomplete="list"
+        class="w-full bg-white border-2 border-brand-text text-brand-text placeholder-brand-muted text-base font-semibold rounded-sm py-2.5 pl-11 pr-24 outline-none shadow-[3px_3px_0_0_rgba(13,84,127,0.25)] focus:shadow-[4px_4px_0_0_#0D547F]">
+      <span class="absolute right-3 top-1/2 -translate-y-1/2 hidden md:flex items-center gap-1 pointer-events-none">
+        <kbd class="kbd">/</kbd><span class="text-xs text-brand-muted font-semibold">ou</span><kbd class="kbd">Ctrl K</kbd>
+      </span>
+      <button id="clear" type="button" class="hidden absolute right-2 top-1/2 -translate-y-1/2 p-1.5 text-brand-text hover:bg-brand-hover rounded-sm focus-ring" aria-label="Limpar busca (Esc)">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+      </button>
+    </div>
+
+    <p id="count" class="shrink-0 text-xs font-bold font-mono text-brand-text bg-brand-hover border border-brand-text/40 px-2.5 py-1.5 rounded-sm hidden sm:block" aria-live="polite">…</p>
+  </div>
+  <p id="q-help" class="sr-only">Use as setas para cima e para baixo para percorrer os resultados e Enter para baixar o driver principal.</p>
+</header>
+
+<main class="max-w-6xl mx-auto px-4 py-4">
+  <div id="status" class="mb-3"></div>
+  <ul id="results" class="bg-white border-2 border-brand-text shadow-[4px_4px_0_0_#0D547F] rounded-sm divide-y divide-brand-text/15 empty:hidden" role="listbox" aria-label="Resultados"></ul>
+</main>
+
+<footer class="max-w-6xl mx-auto px-4 pb-8 pt-2 text-xs font-semibold text-brand-ink/80 flex flex-wrap gap-x-4 gap-y-1">
+  <span><kbd class="kbd">↑</kbd> <kbd class="kbd">↓</kbd> navegar</span>
+  <span><kbd class="kbd">Enter</kbd> baixar driver</span>
+  <span><kbd class="kbd">Esc</kbd> limpar</span>
+  <span class="ml-auto">Ferramenta interna de suporte</span>
+</footer>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<script src="script.js"></script>
 </body>
 </html>
