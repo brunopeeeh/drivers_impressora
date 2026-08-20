@@ -5,7 +5,8 @@
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
-    "build:index": "node scripts/generate-index.mjs"
+    "build:index": "node scripts/generate-index.mjs",
+    "check:index": "npm run build:index && git diff --exit-code data/index.json"
   },
   "dependencies": {
     "express": "^4.18.2",

@@ -32,9 +32,10 @@ function normalizeUrl(url) {
   if (!url) return null;
   const abs = /^https?:\/\//i.test(url) ? url : `${BASE_URL}/${String(url).replace(/^\/+/, '')}`;
   // Drift: URL apontando para dentro deste repo precisa ter o arquivo no disco.
-  const inRepo = abs.match(/\/main\/(.+)$/);
-  if (inRepo) {
-    const relPath = decodeURIComponent(inRepo[1]);
+  // Prefixo completo, nao "/main/" solto: host externo com /main/ no caminho daria falso positivo.
+  const prefix = `${BASE_URL}/`;
+  if (abs.startsWith(prefix)) {
+    const relPath = decodeURIComponent(abs.slice(prefix.length));
     if (!existsSync(join(ROOT, relPath))) missing.push(relPath);
   }
   return abs;
@@ -62,7 +63,7 @@ const dupes = items.map((i) => i.id).filter((id, i, a) => a.indexOf(id) !== i);
 mkdirSync(join(ROOT, 'data'), { recursive: true });
 writeFileSync(
   join(ROOT, 'data', 'index.json'),
-  JSON.stringify({ generatedAt: new Date().toISOString(), baseUrl: BASE_URL, count: items.length, items }, null, 2) + '\n'
+  JSON.stringify({ baseUrl: BASE_URL, count: items.length, items }, null, 2) + '\n'
 );
 
 const uniqueMissing = [...new Set(missing)].sort();
@@ -70,3 +71,6 @@ console.log(`itens: ${items.length}`);
 if (dupes.length) console.log(`ids duplicados: ${[...new Set(dupes)].join(', ')}`);
 console.log(`arquivos faltando: ${uniqueMissing.length}`);
 for (const m of uniqueMissing) console.log(`  - ${m}`);
+
+// Relatorio em log de CI ninguem le: drift derruba o build.
+if (uniqueMissing.length || dupes.length) process.exit(1);
